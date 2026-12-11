@@ -20,7 +20,7 @@
 
 ## 👩🏽‍💻 About Me
 
-I'm a Business Intelligence and Data Analyst with experience across **insurance, financial services, digital telecare and operations**. I use **SQL, Power BI, Python and Azure** to investigate performance, automate reporting and uncover the drivers behind business outcomes.
+I'm a Business Intelligence and Data Analyst with experience across **insurance, financial services, digital telecare and operations**. I use **SQL, Power BI, Python and Databricks** to investigate performance, automate reporting and uncover the drivers behind business outcomes.
 
 My work covers data modelling, dashboard development, root-cause analysis, KPI reporting and ETL, and turning findings into practical recommendations for stakeholders. I'm especially interested in roles that combine technical analysis with commercial thinking to improve performance, customer outcomes and operational efficiency.
 
